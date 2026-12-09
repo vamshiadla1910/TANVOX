@@ -1,0 +1,43 @@
+.tanvox-contact-contact-main {
+  position: relative;
+}
+
+.tanvox-contact-contact-main .tanvox-pg-contact {
+  display: grid;
+  gap: 32px;
+  grid-template-columns: 7fr 5fr;
+  align-items: start;
+}
+
+.tanvox-contact-contact-main .tanvox-pg-details {
+  display: grid;
+  gap: 22px;
+}
+
+.tanvox-contact-contact-main .tanvox-pg-details dt {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--red-2);
+  margin-bottom: 4px;
+}
+
+.tanvox-contact-contact-main .tanvox-pg-details dd {
+  color: #d8dbe4;
+  line-height: 1.6;
+}
+
+.tanvox-contact-contact-main .tanvox-pg-details a:hover {
+  text-decoration: underline;
+}
+
+.tanvox-contact-contact-main-link {
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .tanvox-contact-contact-main .tanvox-pg-contact {
+    grid-template-columns: 1fr;
+  }
+}

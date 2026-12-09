@@ -1,0 +1,43 @@
+.tanvox-careers-open-roles {
+  position: relative;
+}
+
+.tanvox-careers-open-roles .tanvox-pg-role-list {
+  display: grid;
+  gap: 12px;
+}
+
+.tanvox-careers-open-roles .tanvox-pg-role {
+  display: grid;
+  gap: 8px 24px;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  padding: 22px 26px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.tanvox-careers-open-roles .tanvox-pg-role h3 {
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.tanvox-careers-open-roles .tanvox-pg-role p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.tanvox-careers-open-roles-empty {
+  margin-top: 0;
+}
+
+.tanvox-careers-open-roles-mail {
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .tanvox-careers-open-roles .tanvox-pg-role {
+    grid-template-columns: 1fr;
+  }
+}

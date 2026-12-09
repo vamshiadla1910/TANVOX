@@ -1,0 +1,7 @@
+.tanvox-products-product-audience {
+  position: relative;
+}
+
+.tanvox-products-product-audience .tanvox-products-product-audience-copy {
+  color: var(--text);
+}

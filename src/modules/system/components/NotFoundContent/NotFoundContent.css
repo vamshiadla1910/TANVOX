@@ -1,0 +1,18 @@
+.tanvox-pg-notfound {
+  min-height: 80vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 160px var(--pad) 80px;
+}
+
+.tanvox-pg-notfound-code {
+  font-family: var(--serif);
+  font-size: clamp(90px, 18vw, 200px);
+  line-height: 1;
+  color: var(--red);
+}
+
+.tanvox-system-not-found-content-lead {
+  margin-inline: auto;
+}
