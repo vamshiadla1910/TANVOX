@@ -20,14 +20,14 @@ export const SITE_META = {
  * Process and Why Tanvox are homepage sections only and must NOT be here.
  */
 export const PRIMARY_NAV_LINKS = [
-  { label: 'Home', to: '/', match: 'exact' },
+ 
   { label: 'About', to: '/about' },
   { label: 'Industries', to: '/industries' },
   { label: 'Products', to: '/products' },
   { label: 'Services', to: '/services' },
   { label: 'Careers', to: '/careers' },
   { label: 'Collaborations', to: '/collaborations' },
-  { label: 'Contact', to: '/contact' },
+  
 ];
 
 export const START_PROJECT = { label: 'Start Project', to: '/get-a-quote' };
