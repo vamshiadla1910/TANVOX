@@ -7,7 +7,7 @@ export function ProductDetailHero({ product }) {
   const actions = [{ label: 'Request a demo', to: `/contact?topic=demo-${product.slug}` }];
 
   return (
-    <div className="tanvox-products-product-detail-hero">
+    <div className="tanvox-products-product-detail-hero tanvox-module-hero">
       <PageHero
         eyebrow={product.status ? `Product · ${product.status}` : 'Product'}
         title={product.name}

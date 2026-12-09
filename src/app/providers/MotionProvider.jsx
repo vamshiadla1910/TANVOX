@@ -209,6 +209,10 @@ export function MotionProvider({ children }) {
     const introFades = qa(
       '.tanvox-about-about-hero-breadcrumb, .tanvox-about-about-hero-hero-eyebrow, .tanvox-home-hero-hero-copy, .tanvox-about-about-hero-hero-copy, .tanvox-home-hero-hero-ctas, .tanvox-about-about-hero-hero-ctas, .tanvox-home-hero-hero-meta'
     );
+    const moduleHeroFades = qa(
+      '.tanvox-module-hero .tanvox-pg-crumbs, .tanvox-module-hero .tanvox-pg-eyebrow, .tanvox-module-hero .tanvox-pg-h1, .tanvox-module-hero .tanvox-pg-h2, .tanvox-module-hero .tanvox-pg-lead, .tanvox-module-hero .tanvox-pg-notfound-code'
+    );
+    const moduleHeroButtons = qa('.tanvox-module-hero .tanvox-pg-actions .tanvox-common-button-btn');
     const globeEl = qa('.tanvox-home-hero-globe');
     const chips = qa('.tanvox-home-hero-hero-chip');
     const navInner = qa('.tanvox-layout-navbar-nav-inner');
@@ -222,6 +226,8 @@ export function MotionProvider({ children }) {
     step(globeEl, { opacity: () => (window.innerWidth < 961 ? 0.55 : 1), scale: 1, duration: 2.4 }, 0);
     step(navInner, { opacity: 1, y: 0, duration: 1.2 }, 0.2);
     step(introFades, { opacity: 1, y: 0, duration: 1.2, stagger: 0.08 }, 0.3);
+    step(moduleHeroFades, { opacity: 1, y: 0, duration: 1.2, stagger: 0.08 }, 0.38);
+    step(moduleHeroButtons, { opacity: 1, y: 0, duration: 1, stagger: 0.09 }, 0.68);
     step(chips, { opacity: 1, scale: 1, duration: 1.2, stagger: 0.18, ease: 'back.out(1.7)' }, 0.9);
     tl.add(
       () => qa('.tanvox-home-hero-hero-trust [data-count]').forEach(countUpElement),
@@ -274,6 +280,10 @@ export function MotionProvider({ children }) {
     const introFades = qa(
       '.tanvox-about-about-hero-breadcrumb, .tanvox-about-about-hero-hero-eyebrow, .tanvox-home-hero-hero-copy, .tanvox-about-about-hero-hero-copy, .tanvox-home-hero-hero-ctas, .tanvox-about-about-hero-hero-ctas, .tanvox-home-hero-hero-meta'
     );
+    const moduleHeroFades = qa(
+      '.tanvox-module-hero .tanvox-pg-crumbs, .tanvox-module-hero .tanvox-pg-eyebrow, .tanvox-module-hero .tanvox-pg-h1, .tanvox-module-hero .tanvox-pg-h2, .tanvox-module-hero .tanvox-pg-lead, .tanvox-module-hero .tanvox-pg-notfound-code'
+    );
+    const moduleHeroButtons = qa('.tanvox-module-hero .tanvox-pg-actions .tanvox-common-button-btn');
     const globeEl = qa('.tanvox-home-hero-globe');
     const chips = qa('.tanvox-home-hero-hero-chip');
     const navInner = qa('.tanvox-layout-navbar-nav-inner');
@@ -283,6 +293,8 @@ export function MotionProvider({ children }) {
     };
     setIf(introLines, { yPercent: 115 });
     setIf(introFades, { opacity: 0, y: 36 });
+    setIf(moduleHeroFades, { opacity: 0, y: 36 });
+    setIf(moduleHeroButtons, { opacity: 0, y: 22 });
     setIf(globeEl, { opacity: 0, scale: 0.8 });
     setIf(chips, { opacity: 0, scale: 0.7 });
     if (!hasAnimatedNavRef.current) {

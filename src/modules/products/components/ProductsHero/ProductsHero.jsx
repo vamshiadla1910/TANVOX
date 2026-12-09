@@ -3,7 +3,7 @@ import './ProductsHero.css';
 
 export function ProductsHero() {
   return (
-    <div className="tanvox-products-products-hero">
+    <div className="tanvox-products-products-hero tanvox-module-hero">
       <PageHero
         eyebrow="Products"
         title="Products we build and own"

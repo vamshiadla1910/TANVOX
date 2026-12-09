@@ -5,3 +5,13 @@
 .tanvox-products-product-how-it-works .tanvox-products-product-how-it-works-steps {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
+
+.tanvox-products-product-how-it-works .tanvox-pg-steps li {
+  transition: border-color 0.4s var(--ease), background 0.4s var(--ease), transform 0.4s var(--ease);
+}
+
+.tanvox-products-product-how-it-works .tanvox-pg-steps li:hover {
+  border-color: var(--line-2);
+  background: var(--surface-2);
+  transform: translateY(-3px);
+}
