@@ -1,9 +1,12 @@
 import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { useMotion } from '../../../../app/providers/MotionProvider';
 import { SectionLabel } from '../../../../components/common/SectionLabel/SectionLabel';
 import { PROCESS_STEPS } from '../../data/homeData';
 import './Process.css';
+
+gsap.registerPlugin(ScrollTrigger);
 
 function ProcessVisual({ type }) {
   switch (type) {
@@ -59,18 +62,36 @@ export function Process() {
 
   useEffect(() => {
     const el = sectionRef.current;
-    if (!motion || !el) return undefined;
+    if (!el || !motion) return undefined;
 
     const ctx = gsap.context(() => {
+      // Heading and lead text
+      const reveals = el.querySelectorAll('.tanvox-home-process-reveal');
+      if (reveals.length) {
+        gsap.from(reveals, {
+          opacity: 0,
+          y: 40,
+          duration: 1,
+          stagger: 0.15,
+          ease: 'power3.out',
+          scrollTrigger: { trigger: el, start: 'top 75%', once: true },
+        });
+      }
+
+      // Stacked cards
       const pCards = [...el.querySelectorAll('.tanvox-home-process-p-card')];
       pCards.forEach((card, i) => {
+        gsap.set(card, { '--dim': 0 });
+
         gsap.from(card, {
           y: 100,
           duration: 1.2,
           scrollTrigger: { trigger: card, start: 'top 95%', once: true },
         });
+
         const next = pCards[i + 1];
         if (!next) return;
+
         gsap.to(card, {
           scale: 0.9 + i * 0.012,
           '--dim': 0.12,
@@ -85,6 +106,7 @@ export function Process() {
         });
       });
 
+      // Progress meter
       const meterBar = el.querySelector('.tanvox-home-process-process-meter i');
       const cardsWrap = el.querySelector('.tanvox-home-process-process-cards');
       if (meterBar && cardsWrap) {
@@ -99,16 +121,23 @@ export function Process() {
           },
         });
       }
+
+      // Recalculate trigger positions after navigating between pages.
+      requestAnimationFrame(() => ScrollTrigger.refresh());
     }, sectionRef);
 
     return () => ctx.revert();
   }, [motion]);
 
   return (
-    <section ref={sectionRef} className="tanvox-home-process-process tanvox-home-process-section tanvox-home-process-light" id="process">
+    <section
+      ref={sectionRef}
+      className="tanvox-home-process-process tanvox-home-process-section tanvox-home-process-light"
+      id="process"
+    >
       <div className="tanvox-home-process-container tanvox-home-process-process-grid">
         <div className="tanvox-home-process-process-side">
-          <SectionLabel index="04" label="Process" />
+          <SectionLabel index="04" label="How we work" />
           <h2 className="tanvox-home-process-h2 tanvox-home-process-reveal">
             A clear path from <em className="tanvox-home-process-serif">idea</em> to impact.
           </h2>

@@ -1,9 +1,9 @@
-
 .tanvox-services-page {
   width: 100%;
   min-height: 100vh;
-  overflow: hidden;
-  background: #ffffff;
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: clip;
 }
 
 .tanvox-services-page * {
@@ -22,13 +22,4 @@
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
   }
-}
-
-
-.tanvox-services-page {
-  width: 100%;
-  min-height: 100vh;
-  background: var(--bg);
-  color: var(--text);
-  overflow: hidden;
 }

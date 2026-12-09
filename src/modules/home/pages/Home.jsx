@@ -6,7 +6,6 @@ import { Hero } from '../components/Hero/Hero';
 import { WhoWeAre } from '../components/WhoWeAre/WhoWeAre';
 import { Services } from '../components/Services/Services';
 import { ProductsShowcase } from '../components/ProductsShowcase/ProductsShowcase';
-import { Process } from '../components/Process/Process';
 import { WhyTanvox } from '../components/WhyTanvox/WhyTanvox';
 import { CollaborationsStrip } from '../components/CollaborationsStrip/CollaborationsStrip';
 import { TechStack } from '../components/TechStack/TechStack';
@@ -31,7 +30,6 @@ export function Home() {
       <WhoWeAre />
       <Services />
       <ProductsShowcase />
-      <Process />
       <WhyTanvox />
       <CollaborationsStrip />
       <TechStack />
