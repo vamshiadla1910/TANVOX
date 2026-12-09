@@ -8,4 +8,9 @@
   border: 0;
   border-radius: 18px;
   filter: grayscale(0.3) invert(0.92) hue-rotate(180deg);
+  transition: filter 0.6s var(--ease);
+}
+
+.tanvox-contact-contact-map .tanvox-pg-map:hover {
+  filter: grayscale(0.15) invert(0.9) hue-rotate(180deg);
 }

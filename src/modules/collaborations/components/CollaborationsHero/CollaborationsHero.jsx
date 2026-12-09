@@ -3,7 +3,7 @@ import './CollaborationsHero.css';
 
 export function CollaborationsHero() {
   return (
-    <div className="tanvox-collaborations-collaborations-hero">
+    <div className="tanvox-collaborations-collaborations-hero tanvox-module-hero">
       <PageHero
         eyebrow="Collaborations"
         title="Build with Tanvox"

@@ -1,10 +1,15 @@
+import { useRef } from 'react';
 import { Section, SiteLink } from '../../../../components/shared/PageKit/PageKit';
+import { useSectionReveal } from '../../../../hooks/useSectionReveal';
 import { INDUSTRIES, RETAIL_TILE } from '../../data/industriesData';
 import './IndustriesGrid.css';
 
 export function IndustriesGrid() {
+  const sectionRef = useRef(null);
+  useSectionReveal(sectionRef);
+
   return (
-    <div className="tanvox-industries-industries-grid">
+    <div ref={sectionRef} className="tanvox-industries-industries-grid">
       <Section eyebrow="Where we work" title="Industries we serve">
         <div className="tanvox-pg-grid">
           {INDUSTRIES.map((ind) => (

@@ -4,7 +4,7 @@ import './NotFoundContent.css';
 
 export function NotFoundContent() {
   return (
-    <div className="tanvox-pg-notfound">
+    <div className="tanvox-pg-notfound tanvox-module-hero">
       <div>
         <div className="tanvox-pg-notfound-code" aria-hidden="true">{NOT_FOUND_CODE}</div>
         <h1 className="tanvox-pg-h2">{NOT_FOUND_TITLE}</h1>

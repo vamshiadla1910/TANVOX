@@ -16,6 +16,13 @@
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 16px;
+  transition: border-color 0.4s var(--ease), background 0.4s var(--ease), transform 0.4s var(--ease);
+}
+
+.tanvox-careers-open-roles .tanvox-pg-role:hover {
+  border-color: var(--line-2);
+  background: var(--surface-2);
+  transform: translateY(-3px);
 }
 
 .tanvox-careers-open-roles .tanvox-pg-role h3 {

@@ -1,10 +1,15 @@
+import { useRef } from 'react';
 import { Section, SiteLink } from '../../../../components/shared/PageKit/PageKit';
+import { useSectionReveal } from '../../../../hooks/useSectionReveal';
 import { PRODUCTS } from '../../data/productsData';
 import './ProductsList.css';
 
 export function ProductsList() {
+  const sectionRef = useRef(null);
+  useSectionReveal(sectionRef);
+
   return (
-    <div className="tanvox-products-products-list">
+    <div ref={sectionRef} className="tanvox-products-products-list">
       <Section eyebrow="Our products" title="Four platforms, built and run by Tanvox">
         <div className="tanvox-pg-grid tanvox-pg-grid-2">
           {PRODUCTS.map((p) => (

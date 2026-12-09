@@ -1,9 +1,14 @@
+import { useRef } from 'react';
 import { Section, SiteLink } from '../../../../components/shared/PageKit/PageKit';
+import { useSectionReveal } from '../../../../hooks/useSectionReveal';
 import './IndustryProof.css';
 
 export function IndustryProof({ industry }) {
+  const sectionRef = useRef(null);
+  useSectionReveal(sectionRef);
+
   return (
-    <div className="tanvox-industries-industry-proof">
+    <div ref={sectionRef} className="tanvox-industries-industry-proof">
       <Section eyebrow="Proof" title="Related work">
         <div className="tanvox-pg-grid tanvox-pg-grid-4">
           {industry.proof.map((proof) => {

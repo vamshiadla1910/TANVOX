@@ -3,7 +3,7 @@ import './ContactHero.css';
 
 export function ContactHero() {
   return (
-    <div className="tanvox-contact-contact-hero">
+    <div className="tanvox-contact-contact-hero tanvox-module-hero">
       <PageHero
         eyebrow="Contact"
         title="Let’s talk about what you want to build"

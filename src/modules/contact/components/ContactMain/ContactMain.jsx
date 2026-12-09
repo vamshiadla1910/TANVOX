@@ -1,12 +1,17 @@
+import { useRef } from 'react';
 import { useLocation } from 'react-router-dom';
 import { FormKit } from '../../../../components/shared/PageKit/FormKit';
 import { Section, SiteLink } from '../../../../components/shared/PageKit/PageKit';
+import { useSectionReveal } from '../../../../hooks/useSectionReveal';
 import { SITE_META } from '../../../../data/siteData';
 import { CONTACT_FORM_FIELDS, CONTACT_FORM_SUCCESS } from '../../data/contactData';
 import './ContactMain.css';
 
 export function ContactMain() {
   const { search } = useLocation();
+  const sectionRef = useRef(null);
+  useSectionReveal(sectionRef);
+
   const topic = new URLSearchParams(search).get('topic') || '';
   const demo = topic.startsWith('demo-') ? topic.slice(5) : '';
 
@@ -15,7 +20,7 @@ export function ContactMain() {
     : {};
 
   return (
-    <div className="tanvox-contact-contact-main">
+    <div ref={sectionRef} className="tanvox-contact-contact-main">
       <Section>
         <div className="tanvox-pg-contact">
           <FormKit

@@ -6,7 +6,7 @@ export function IndustryDetailHero({ industry }) {
   usePageMeta(industry.searchTitle, industry.searchDescription);
 
   return (
-    <div className="tanvox-industries-industry-detail-hero">
+    <div className="tanvox-industries-industry-detail-hero tanvox-module-hero">
       <PageHero
         eyebrow={industry.name}
         title={industry.h1}

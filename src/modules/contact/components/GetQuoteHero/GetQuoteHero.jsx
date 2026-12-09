@@ -3,7 +3,7 @@ import './GetQuoteHero.css';
 
 export function GetQuoteHero() {
   return (
-    <div className="tanvox-contact-get-quote-hero">
+    <div className="tanvox-contact-get-quote-hero tanvox-module-hero">
       <PageHero
         eyebrow="Start Project"
         title="Tell us about your project"

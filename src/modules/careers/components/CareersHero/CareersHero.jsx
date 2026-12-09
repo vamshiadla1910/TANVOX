@@ -3,7 +3,7 @@ import './CareersHero.css';
 
 export function CareersHero() {
   return (
-    <div className="tanvox-careers-careers-hero">
+    <div className="tanvox-careers-careers-hero tanvox-module-hero">
       <PageHero
         eyebrow="Careers"
         title="Build the next generation of intelligent software with us"

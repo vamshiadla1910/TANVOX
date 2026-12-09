@@ -3,7 +3,7 @@ import './IndustriesHero.css';
 
 export function IndustriesHero() {
   return (
-    <div className="tanvox-industries-industries-hero">
+    <div className="tanvox-industries-industries-hero tanvox-module-hero">
       <PageHero
         eyebrow="Industries"
         title="Technology shaped by your industry"
