@@ -1,6 +1,4 @@
-
-
- .tanvox-home-process-container {
+.tanvox-home-process-container {
   width: 100%;
   max-width: var(--maxw);
   margin: 0 auto;
@@ -33,19 +31,9 @@
 .tanvox-home-process-light .tanvox-home-process-h2 em {
   color: var(--red);
 }
-.js .tanvox-home-process-reveal {
-  opacity: 0;
-  transform: translateY(40px);
-}
 @media (max-width: 640px) {
   .tanvox-home-process-section {
     padding: 88px 0;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .js .tanvox-home-process-reveal {
-    opacity: 1;
-    transform: none;
   }
 }
 /* ---------- Process (light) ---------- */
