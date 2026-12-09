@@ -1,0 +1,7 @@
+.tanvox-products-product-how-it-works {
+  position: relative;
+}
+
+.tanvox-products-product-how-it-works .tanvox-products-product-how-it-works-steps {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}

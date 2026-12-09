@@ -1,0 +1,15 @@
+import { PageHero } from '../../../../components/shared/PageKit/PageKit';
+import './CollaborationsHero.css';
+
+export function CollaborationsHero() {
+  return (
+    <div className="tanvox-collaborations-collaborations-hero">
+      <PageHero
+        eyebrow="Collaborations"
+        title="Build with Tanvox"
+        lead="We work with organizations that want to deliver better technology together."
+        actions={[{ label: 'Become a partner', to: '/collaborations#partner-form' }]}
+      />
+    </div>
+  );
+}
