@@ -4,13 +4,16 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { useMotion } from '../../../app/providers/MotionProvider';
 import { useScramble } from '../../../hooks/useScramble';
-import { MOBILE_MENU_LINKS, PRIMARY_NAV_LINKS, SITE_META, SOCIAL_LINKS } from '../../../data/siteData';
+import { MOBILE_MENU_LINKS, PRIMARY_NAV_LINKS, SITE_META, SOCIAL_LINKS, START_PROJECT } from '../../../data/siteData';
 import { Button } from '../../common/Button/Button';
 import './Navbar.css';
 
 export function Navbar() {
   const location = useLocation();
-  const isAbout = location.pathname === '/about';
+  const isActivePath = (item) =>
+    item.match === 'exact'
+      ? location.pathname === item.to
+      : location.pathname === item.to || location.pathname.startsWith(`${item.to}/`);
   const navRef = useRef(null);
   const menuRef = useRef(null);
 
@@ -116,10 +119,10 @@ export function Navbar() {
       <header ref={navRef} className="tanvox-layout-navbar-nav">
         <div className="tanvox-layout-navbar-nav-inner tanvox-layout-navbar-container">
           <a
-            href={isAbout ? '/' : '#home'}
+            href="/"
             className="tanvox-layout-navbar-brand"
             aria-label="Tanvox Technologies home"
-            onClick={(e) => handleLinkClick(e, isAbout ? '/' : '/#home')}
+            onClick={(e) => handleLinkClick(e, '/')}
           >
             <img
               className="tanvox-layout-navbar-brand-logo"
@@ -132,14 +135,13 @@ export function Navbar() {
 
           <nav className="tanvox-layout-navbar-nav-links" aria-label="Primary">
             {PRIMARY_NAV_LINKS.map((item) => {
-              const isCurrentAbout = item.to === '/about' && isAbout;
+              const active = isActivePath(item);
               return (
                 <a
                   key={item.label}
                   href={item.to}
-                  data-hash={item.hashId || undefined}
-                  className={isCurrentAbout ? 'tanvox-layout-navbar-is-active' : undefined}
-                  aria-current={isCurrentAbout ? 'page' : undefined}
+                  className={active ? 'tanvox-layout-navbar-is-active' : undefined}
+                  aria-current={active ? 'page' : undefined}
                   data-scramble=""
                   onClick={(e) => handleLinkClick(e, item.to)}
                 >
@@ -150,11 +152,8 @@ export function Navbar() {
           </nav>
 
           <div className="tanvox-layout-navbar-nav-right">
-            <span className="tanvox-layout-navbar-nav-status">
-              <i /> {SITE_META.statusText}
-            </span>
-            <Button to="/#contact" variant="primary" size="sm">
-              Start a project
+            <Button to={START_PROJECT.to} variant="primary" size="sm">
+              {START_PROJECT.label}
             </Button>
             <button
               type="button"
@@ -179,6 +178,7 @@ export function Navbar() {
               <a
                 key={item.num}
                 href={item.to}
+                aria-current={location.pathname === item.to ? 'page' : undefined}
                 onClick={(e) => handleLinkClick(e, item.to)}
               >
                 <small>{item.num}</small>
@@ -187,6 +187,13 @@ export function Navbar() {
             ))}
           </nav>
           <div className="tanvox-layout-navbar-menu-foot">
+            <a
+              href={START_PROJECT.to}
+              className="tanvox-layout-navbar-menu-cta"
+              onClick={(e) => handleLinkClick(e, START_PROJECT.to)}
+            >
+              {START_PROJECT.label}
+            </a>
             <a href={`mailto:${SITE_META.email}`}>{SITE_META.email}</a>
             <div className="tanvox-layout-navbar-menu-social">
               {SOCIAL_LINKS.map((social) => (

@@ -4,7 +4,7 @@ export const SERVICES_DATA = [
     id: "01",
     icon: "◈",
     title: "AI and Agents",
-    image: "/assets/Services/AI Security&Cybersecurity.png",
+    image: "/assets/Services/AI&Agents.png",
     alt: "AI engineering team working with enterprise AI and agent orchestration systems",
     description:
       "Move beyond traditional automation with intelligent AI-powered operations that work alongside your teams.",
@@ -21,7 +21,7 @@ export const SERVICES_DATA = [
     id: "02",
     icon: "⌘",
     title: "AI Security and Cybersecurity",
-    image: "/assets/Services/AI&Agents.png",
+    image: "/assets/Services/AI Security&Cybersecurity.png",
     alt: "Cybersecurity operations center monitoring enterprise security systems",
     description:
       "Protect your applications, business data and AI systems with security built into every stage of technology.",

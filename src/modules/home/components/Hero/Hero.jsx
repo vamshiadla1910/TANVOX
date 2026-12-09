@@ -75,8 +75,8 @@ export function Hero() {
               business software — with security designed in from the first line of code.
             </p>
             <div className="tanvox-home-hero-hero-ctas">
-              <Button to="/#contact" variant="primary" arrow>
-                Start a project
+              <Button to="/get-a-quote" variant="primary" arrow>
+                Start Project
               </Button>
               <Button to="/#services" variant="ghost">
                 Explore services

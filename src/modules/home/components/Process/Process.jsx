@@ -108,7 +108,7 @@ export function Process() {
     <section ref={sectionRef} className="tanvox-home-process-process tanvox-home-process-section tanvox-home-process-light" id="process">
       <div className="tanvox-home-process-container tanvox-home-process-process-grid">
         <div className="tanvox-home-process-process-side">
-          <SectionLabel index="04" label="How we work" />
+          <SectionLabel index="04" label="Process" />
           <h2 className="tanvox-home-process-h2 tanvox-home-process-reveal">
             A clear path from <em className="tanvox-home-process-serif">idea</em> to impact.
           </h2>

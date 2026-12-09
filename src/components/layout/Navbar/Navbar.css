@@ -241,7 +241,7 @@
   }
 }
 
-@media (max-width: 960px) {
+@media (max-width: 1024px) {
   .tanvox-layout-navbar-nav-links {
     display: none;
   }
@@ -252,3 +252,25 @@
     display: block;
   }
 }
+
+/* Start Project inside the mobile menu: full-width button (dev doc, navbar behaviour) */
+.tanvox-layout-navbar-menu-cta {
+  flex: 1 1 100%;
+  display: block;
+  padding: 16px 24px;
+  border-radius: 999px;
+  background: var(--red);
+  color: #fff;
+  font-weight: 600;
+  text-align: center;
+}
+.tanvox-layout-navbar-menu-cta:hover { background: var(--navy); }
+
+/* 8 links + button need tighter spacing between 1025px and 1280px */
+@media (min-width: 1025px) and (max-width: 1280px) {
+  .tanvox-layout-navbar-nav-links { gap: 2px; padding: 4px; }
+  .tanvox-layout-navbar-nav-links a { padding: 8px 10px; font-size: 13px; }
+}
+
+.tanvox-layout-navbar-nav-links a:focus-visible,
+.tanvox-layout-navbar-burger:focus-visible { outline: 2px solid var(--red-2); outline-offset: 2px; }

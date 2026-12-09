@@ -2,30 +2,41 @@ export const SITE_META = {
   name: 'Tanvox Technologies',
   tagline: 'People · Technology · Safer Tomorrow',
   statusText: 'Taking projects for Q1 2027',
-  email: 'hello@tanvox.tech',
+  email: 'info@tanvox.in',
+  phone: '+91 96765 07387',
+  phoneHref: 'tel:+919676507387',
+  address:
+    '3rd Floor, Plot No. 305, Ayyappa Society Main Road, SBH Officers Colony, Mega Hills, Madhapur, Hyderabad, Telangana 500081',
+  mapEmbed:
+    'https://www.google.com/maps?q=Ayyappa+Society+Main+Road+Madhapur+Hyderabad+500081&output=embed',
+  mapLink:
+    'https://www.google.com/maps/search/?api=1&query=Ayyappa+Society+Main+Road+Madhapur+Hyderabad+500081',
   logo: '/assets/logo-dark.png',
 };
 
+/**
+ * Navbar order is fixed by the Website Development Document:
+ * Home > About > Industries > Products > Services > Careers > Collaborations > Contact
+ * Process and Why Tanvox are homepage sections only and must NOT be here.
+ */
 export const PRIMARY_NAV_LINKS = [
-  { label: 'Home', to: '/', hashId: null },
-  { label: 'About', to: '/about', hashId: null },
-  { label: 'Services', to: '/services', hashId: 'services' },
-  { label: 'Industries', to: '/#industries', hashId: 'industries' },
-  { label: 'Products', to: '/#products', hashId: 'products' },
-  { label: 'Careers', to: '/#careers', hashId: 'careers' },
-  { label: 'Collaboration', to: '/#collaboration', hashId: 'collaboration' },
-
+  { label: 'Home', to: '/', match: 'exact' },
+  { label: 'About', to: '/about' },
+  { label: 'Industries', to: '/industries' },
+  { label: 'Products', to: '/products' },
+  { label: 'Services', to: '/services' },
+  { label: 'Careers', to: '/careers' },
+  { label: 'Collaborations', to: '/collaborations' },
+  { label: 'Contact', to: '/contact' },
 ];
 
-export const MOBILE_MENU_LINKS = [
-  { num: '01', label: 'Home', to: '/' },
-  { num: '02', label: 'About us', to: '/about' },
-  { num: '03', label: 'Services', to: '/services' },
-  { num: '04', label: 'Industries', to: '/#industries' },
-  { num: '05', label: 'Products', to: '/#products' },
-  { num: '06', label: 'Careers', to: '/#careers' },
-  { num: '07', label: 'Collaboration', to: '/#collaboration' },
-];
+export const START_PROJECT = { label: 'Start Project', to: '/get-a-quote' };
+
+export const MOBILE_MENU_LINKS = PRIMARY_NAV_LINKS.map((item, i) => ({
+  num: String(i + 1).padStart(2, '0'),
+  label: item.label,
+  to: item.to,
+}));
 
 export const SOCIAL_LINKS = [
   { label: 'LinkedIn', href: '#' },
@@ -37,22 +48,24 @@ export const FOOTER_COLUMNS = [
   {
     title: 'Services',
     links: [
-      { label: 'Web Applications', to: '/services' },
-      { label: 'Mobile Apps', to: '/services' },
-      { label: 'AI & Automation', to: '/services' },
-      { label: 'Cyber Security', to: '/services' },
-      { label: 'CRM & ERP', to: '/services' },
+      { label: 'AI and Agents', to: '/services/ai-and-agents' },
+      { label: 'AI Security', to: '/services/ai-security' },
+      { label: 'Software and SaaS', to: '/services/software-and-saas' },
+      { label: 'Enterprise Platforms', to: '/services/enterprise-platforms' },
+      { label: 'Cloud, DevOps and FinOps', to: '/services/cloud-devops-finops' },
+      { label: 'Managed Services and AMC', to: '/services/managed-services-amc' },
     ],
   },
   {
     title: 'Company',
     links: [
       { label: 'About us', to: '/about' },
-      { label: 'Services', to: '/services' },
-      { label: 'Process', to: '/#process' },
-      { label: 'Why Tanvox', to: '/#why' },
-      { label: 'FAQ', to: '/#faq' },
-      { label: 'Contact', to: '/#contact' },
+      { label: 'Industries', to: '/industries' },
+      { label: 'Products', to: '/products' },
+      { label: 'Careers', to: '/careers' },
+      { label: 'Collaborations', to: '/collaborations' },
+      { label: 'Contact', to: '/contact' },
+      { label: 'Start Project', to: '/get-a-quote' },
     ],
   },
 ];

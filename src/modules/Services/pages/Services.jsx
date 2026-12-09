@@ -8,17 +8,19 @@ import "./Services.css";
 
 function Services() {
   return (
-    <main className="tanvox-services-page">
+    <div className="tanvox-services-page">
 
       <ServicesHero />
 
       <ServicesOverview />
+      
+     
 
       <WhereToStart />
 
       <ServicesCTA />
 
-    </main>
+    </div>
   );
 }
 

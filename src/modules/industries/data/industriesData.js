@@ -1,0 +1,141 @@
+/** Content from "Page-wise Content" section 5. Retail has no detail page until you have a project to show. */
+export const INDUSTRIES = [
+  {
+    slug: 'fintech',
+    name: 'Financial Services and FinTech',
+    short: 'Intelligent financial platforms, lending technology, compliance workflows and financial automation.',
+    searchTitle: 'FinTech software development | Tanvox Technologies',
+    searchDescription: 'Secure, scalable fintech platforms: onboarding, lending, payments, compliance and financial dashboards.',
+    h1: 'Secure, scalable financial technology',
+    summary: 'We make financial technology more accessible, efficient, secure and scalable.',
+    challenges: ['Strict compliance requirements', 'Slow manual onboarding and approvals', 'Fragmented data across systems'],
+    build: [
+      'Digital financial platforms and FinTech SaaS',
+      'KYC and digital onboarding',
+      'Payment gateway integrations',
+      'Lending and loan management platforms',
+      'Banking and financial service integrations',
+      'Financial workflow automation and data processing',
+      'Compliance-oriented workflows',
+      'Financial dashboards and analytics',
+      'AI-powered financial operations',
+    ],
+    proof: ['Finsolz', 'Aveera'],
+    cta: 'Planning a fintech product?',
+  },
+  {
+    slug: 'education',
+    name: 'Education and EdTech',
+    short: 'Digital learning, institutional management and AI-powered education.',
+    searchTitle: 'EdTech and LMS development | Tanvox Technologies',
+    searchDescription: 'Learning management systems, assessment platforms and AI-powered learning, built for institutions and trainers.',
+    h1: 'Technology that makes education more connected',
+    summary:
+      'We help institutions, training organizations and learning businesses create connected digital experiences that are accessible and intelligent.',
+    challenges: ['Disconnected learning and administration tools', 'Limited insight into learner progress', 'Manual certificate and record requests'],
+    build: [
+      'Learning management systems (LMS)',
+      'Student information systems (SIS)',
+      'Digital learning platforms and training portals',
+      'Examination and assessment platforms',
+      'Learning analytics',
+      'AI-powered learning assistants and tutoring',
+      'Education workflow automation',
+      'Institution management platforms',
+    ],
+    proof: ['TXpathwing', '100transcripts'],
+    proofLinks: { TXpathwing: '/products/txpathwing' },
+    cta: 'Building a learning platform?',
+  },
+  {
+    slug: 'healthcare',
+    name: 'Healthcare and Professional Services',
+    short: 'Digital applications, workflow automation, data management and connected platforms.',
+    searchTitle: 'Healthcare software development | Tanvox Technologies',
+    searchDescription: 'Healthcare applications, telemedicine and analytics portals with workflow automation and data management.',
+    h1: 'Connected digital healthcare',
+    summary: 'Digital applications, workflow automation and data management for healthcare and professional service organizations.',
+    challenges: ['Scattered records', 'Audit and compliance reporting', 'Manual coordination between teams'],
+    build: [
+      'Telemedicine and patient-facing applications',
+      'Analytics and reporting portals',
+      'Record visibility and compliance tracking',
+      'Workflow automation',
+      'Connected data platforms',
+    ],
+    // TODO(content owner): add a compliance note naming only regulations you have actually worked with.
+    proof: ['TX-Health'],
+    cta: 'Building for healthcare?',
+  },
+  {
+    slug: 'real-estate',
+    name: 'Real Estate and Rental',
+    short: 'Platforms for property, PG, hostel and commercial space management.',
+    searchTitle: 'Rental and property management software | Tanvox Technologies',
+    searchDescription: 'Platforms for PG, hostel and commercial space management, built by the team behind Rennto.',
+    h1: 'Property and rental management, simplified',
+    summary: 'Technology that connects owners, managers and tenants.',
+    challenges: ['Tracking rent and tenants across properties', 'Keeping owner and tenant data separate and secure', 'Manual day-to-day management'],
+    build: ['Property listings and search', 'Tenant management', 'Rent tracking and secure access', 'Multi-tenant management platforms'],
+    proof: ['Rennto'],
+    proofLinks: { Rennto: '/products/rennto' },
+    cta: 'Managing rental properties?',
+  },
+  {
+    slug: 'enterprise',
+    name: 'Enterprise and Corporate',
+    short: 'ERP, CRM, HRM, business operating systems and enterprise automation.',
+    searchTitle: 'ERP, CRM and HRM for enterprises | Tanvox Technologies',
+    searchDescription: 'Connected enterprise platforms and automation for finance, people, customers and operations.',
+    h1: 'Run the whole business on connected systems',
+    summary: 'ERP, CRM, HRM, business operating systems and enterprise automation, tailored to your processes.',
+    challenges: ['Fragmented systems', 'Manual processes', 'No single view of the business'],
+    build: [
+      'ERP and CRM platforms',
+      'HRM and payroll integration',
+      'Business operating systems',
+      'Process automation and AI agents',
+      'Enterprise system integration',
+    ],
+    proof: ['TX-PMS', 'TXhub'],
+    proofLinks: { TXhub: '/products/txhub' },
+    cta: 'Connecting your enterprise systems?',
+  },
+  {
+    slug: 'startups',
+    name: 'Startups and Technology Companies',
+    short: 'SaaS products, MVP development, product engineering and cloud infrastructure.',
+    searchTitle: 'MVP and SaaS development for startups | Tanvox Technologies',
+    searchDescription: 'From idea to launch: MVPs, SaaS products, product engineering and cloud setup for startups.',
+    h1: 'Turn your idea into a scalable product',
+    summary:
+      'We help startups, entrepreneurs and established companies turn business ideas into scalable software products.',
+    challenges: ['Deciding the smallest version worth launching', 'Building a product that can scale', 'Setting up cloud and delivery early'],
+    build: [
+      'Product discovery and architecture',
+      'MVP development',
+      'Multi-tenant SaaS',
+      'Subscription and billing',
+      'Cloud setup and DevOps',
+      'Ongoing product evolution',
+    ],
+    proof: ['Uniflue', 'ChatApp Plus'],
+    proofLinks: { Uniflue: '/products/uniflue' },
+    cta: 'Have an idea? Tell us about it.',
+  },
+];
+
+export const RETAIL_TILE = {
+  name: 'Retail and E-commerce',
+  short: 'Commerce platforms, business automation, customer engagement and analytics.',
+};
+
+export const ALSO_SERVING = ['Manufacturing', 'Logistics and transportation', 'Government and public sector'];
+
+export const CROSS_INDUSTRY = [
+  { title: 'AI and automation', text: 'Intelligent workflows and assistants shaped around your data.' },
+  { title: 'Cloud and DevOps', text: 'Reliable, cost-aware environments and automated delivery.' },
+  { title: 'Security and compliance', text: 'Security, governance and reliability at every stage.' },
+];
+
+export const getIndustry = (slug) => INDUSTRIES.find((i) => i.slug === slug);

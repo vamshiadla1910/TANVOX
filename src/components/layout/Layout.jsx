@@ -7,6 +7,7 @@ import { Loader } from '../common/Loader/Loader';
 import { Toast } from '../common/Toast/Toast';
 import { Navbar } from './Navbar/Navbar';
 import { Footer } from './Footer/Footer';
+import '../shared/PageKit/PageKit.css';
 
 export function Layout({ children }) {
   const location = useLocation();
@@ -42,6 +43,9 @@ export function Layout({ children }) {
 
   return (
     <>
+      <a className="tanvox-pg-skip" href="#main-content">
+        Skip to content
+      </a>
       <Loader />
       <div className="tanvox-app-scroll-progress" aria-hidden="true">
         <i ref={progressBarRef} />
@@ -51,7 +55,7 @@ export function Layout({ children }) {
       <Navbar />
 
       <div className="tanvox-app-smooth">
-        <main>{children}</main>
+        <main id="main-content">{children}</main>
         <Footer />
       </div>
 

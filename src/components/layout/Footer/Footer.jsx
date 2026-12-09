@@ -10,10 +10,9 @@ const LETTERS = ['T', 'A', 'N', 'V', 'O', 'X'];
 
 export function Footer() {
   const location = useLocation();
-  const isAbout = location.pathname === '/about';
   const footWordRef = useRef(null);
   const toTopRef = useRef(null);
-  const { motion, navigateWithCurtain } = useMotion();
+  const { motion, navigateWithCurtain, scrollToTarget } = useMotion();
 
   useMagnetic(toTopRef, true);
 
@@ -113,7 +112,11 @@ export function Footer() {
                   {social.footerLabel || social.label}
                 </a>
               ))}
-              <a href={`mailto:${SITE_META.email}`}>Email</a>
+              <a href={`mailto:${SITE_META.email}`}>{SITE_META.email}</a>
+              <a href={SITE_META.phoneHref}>{SITE_META.phone}</a>
+              <a href={SITE_META.mapLink} target="_blank" rel="noopener noreferrer">
+                Madhapur, Hyderabad
+              </a>
             </div>
           </div>
         </div>
@@ -134,10 +137,13 @@ export function Footer() {
           </span>
           <a
             ref={toTopRef}
-            href={isAbout ? '#top' : '#home'}
+            href="#top"
             className="tanvox-layout-footer-to-top tanvox-layout-footer-magnetic"
             aria-label="Back to top"
-            onClick={(e) => handleNavClick(e, isAbout ? '/about#top' : '/#home')}
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToTarget(document.querySelector('#home') || document.querySelector('#top') || document.body);
+            }}
           >
             <svg viewBox="0 0 24 24">
               <path d="M12 19V5M6 11l6-6 6 6" />

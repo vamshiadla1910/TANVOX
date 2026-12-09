@@ -19,7 +19,7 @@ function ServicesCTA() {
         </p>
 
         <Link
-          to="/get-quote"
+          to="/get-a-quote"
           className="tanvox-services-cta-button"
         >
           Get a Quote
