@@ -71,10 +71,7 @@ export default function ServicesOverview() {
                 "--reveal-delay": `${(index % 3) * 120}ms`,
               }}
             >
-              <Link
-                to={service.link}
-                className="tanvox-service-card-link"
-              >
+              
                 <div className="tanvox-service-card-image">
                   <img
                     src={service.image}
@@ -84,25 +81,15 @@ export default function ServicesOverview() {
                 </div>
 
                 <div className="tanvox-service-card-content">
-                  <div className="tanvox-service-card-icon">
-                    {service.icon}
-                  </div>
+                 
 
                   <h3>{service.title}</h3>
 
                   <p>{service.description}</p>
 
-                  <ul>
-                    {service.features?.map((feature, featureIndex) => (
-                      <li key={featureIndex}>{feature}</li>
-                    ))}
-                  </ul>
-
-                  <span className="tanvox-service-card-arrow">
-                    Explore service →
-                  </span>
+                 
                 </div>
-              </Link>
+              
             </article>
           ))}
         </div>

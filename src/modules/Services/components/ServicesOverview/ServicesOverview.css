@@ -294,7 +294,10 @@
 }
 
 .tanvox-services-grid-heading.tanvox-services-grid-reveal.is-visible {
-  transform: translateY(0);
+    transform: translateY(0);
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 /* =========================================
